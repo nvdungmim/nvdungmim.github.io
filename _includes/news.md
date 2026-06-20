@@ -1,6 +1,7 @@
 <h2 style="margin: 60px 0px 10px;">News</h2>
 
 <ul>
+<li><strong>[Jul. 2026]</strong> I will participate in the <a href=" https://viasm.edu.vn/hdkh/truong-he-toan-hoc-sinh-vien-2026">summer school</a> organized by VIASM at Đắk Lắk!</li>
 <li><strong>[Jul. 2025]</strong> I will participate in the <a href="https://viasm.edu.vn/hdkh/truong-he-toan-hoc-sinh-vien-nam-2025">summer school</a> organized by VIASM at Da Nang!</li>
 <li><strong>[Nov. 2024]</strong> I will contribute by organizing some games for children at the <a href="https://viasm.edu.vn/hdkh/MOD-NB-2024">Math Open Day Ninh Binh 2024</a>.</li>
 <!--
