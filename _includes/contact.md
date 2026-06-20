@@ -4,6 +4,6 @@
 <br />
 <strong>Office Location:</strong> 
 <br />
-<strong>Email:</strong> <email>nvandungmim (at) gmail.com</email>
+<strong>Email:</strong> <email>nvdungmim (at) gmail.com</email>
 <br />
 <strong>Phone:</strong> </p>
