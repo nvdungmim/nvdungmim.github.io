@@ -5,3 +5,7 @@
 - name: Terence Tao
   url: https://terrytao.wordpress.com/
   topics: Analysis and number theory
+
+- name: Alfred Menezes
+  url: https://cryptography101.ca/
+  topics: Applied cryptography
