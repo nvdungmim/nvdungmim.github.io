@@ -34,10 +34,9 @@
     font-size: 17px;
   }
   
-  .topnav a.normal[aria-current] {
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 5px;
+  .topnav a.normal[aria-current] > span {
+    border-bottom: 2px solid currentColor;
+    padding-bottom: 3px;
   }
 
   /* Change the color of links on hover */

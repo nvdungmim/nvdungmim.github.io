@@ -82,6 +82,9 @@
         }
 
         .wrapper > header .image.avatar img { width: 130px; }
+        .wrapper > header .profile-details { line-height: 1.9; }
+        .profile-details .position { display: block; font-size: 1.1rem; }
+        .wrapper > header .social-icons { margin-top: 10px; }
         .wrapper > section { font-size: 17px; }
         .wrapper > section h2 { font-size: 1.57rem; }
         .recommended-blogs { padding: 0 20px 36px; }
@@ -128,16 +131,14 @@
 
         <h1>{{ site.title }}</h1>
 
-        {% if site.position %}
-        <position style="font-size:1.10rem;">{{ site.position }}</position>
-        <br>
-        {% endif %}
-        {% if site.affiliation %}
-        <a href="{{ site.affiliation_link }}" rel="noopener"><autocolor>Hanoi University of Science<br>VNU-HUS</autocolor></a>
-        <br>
-        {% endif %}
-        <br>
-        <br>
+        <div class="profile-details">
+          {% if site.position %}
+          <span class="position">{{ site.position }}</span>
+          {% endif %}
+          {% if site.affiliation %}
+          <a href="{{ site.affiliation_link }}" rel="noopener"><autocolor>Hanoi University of Science<br>VNU-HUS</autocolor></a>
+          {% endif %}
+        </div>
 
         {% if site.link_type == 'text' %}
         [<a href="{{ site.google_scholar }}">Google Scholar</a>]
@@ -161,7 +162,7 @@
         {% endif %}
 
         {% if site.github_link %}
-        <a style="margin: 0 5px 0 0" href="{{ site.github_link }}">
+        <a aria-label="GitHub" href="{{ site.github_link }}">
           <i class="fab fa-github"></i>
         </a>
         {% endif %}
