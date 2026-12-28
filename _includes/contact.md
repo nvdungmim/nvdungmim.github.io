@@ -2,8 +2,4 @@
 
 <p><strong>Address:</strong> <a href="https://maps.app.goo.gl/Rvzv6LN33qvBPrqC8">334 Nguyễn Trãi, Thanh Xuân, Hà Nội, Việt Nam</a>
 <br />
-<strong>Office Location:</strong> 
-<br />
-<strong>Email:</strong> <email>nvdungmim (at) gmail.com</email>
-<br />
-<strong>Phone:</strong> </p>
+<strong>Email:</strong> <email>nvdungmim (at) gmail.com</email></p>

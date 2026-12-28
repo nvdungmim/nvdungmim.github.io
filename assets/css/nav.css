@@ -34,6 +34,12 @@
     font-size: 17px;
   }
   
+  .topnav a.normal[aria-current] {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
+  }
+
   /* Change the color of links on hover */
   .topnav a.normal:hover {
     background-color: #ddd;

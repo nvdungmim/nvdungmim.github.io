@@ -9,8 +9,9 @@
     </svg>
   </button>
   <div id="myLinks">
+    {% assign path_parts = page.url | split: '/' %}
     {% for link in site.data.navigation.main %}
-      <a class="normal{% if link.right %} right{% endif %}" href="{{ link.url }}">{{ link.title }}</a>
+      <a class="normal{% if link.right %} right{% endif %}" href="{{ link.url }}"{% if link.url == page.url or link.url == '/' and page.layout == 'homepage' %} aria-current="page"{% elsif path_parts[1] == 'blog' and link.url == '/blog/index.html' %} aria-current="location"{% endif %}>{{ link.title }}</a>
     {% endfor %}
   </div>
 </nav>
