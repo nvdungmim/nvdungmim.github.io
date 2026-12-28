@@ -14,7 +14,7 @@ main:
   #  url: /publications/
 
   - title: "My Blog"
-    url: /blog/
+    url: /blog/index.html
 
   - title: "Home"
     url: /
