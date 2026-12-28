@@ -63,23 +63,8 @@
     {% include navigation.md %}
     
 
-    <script src="./assets/js/vanilla-back-to-top.min.js"></script>
-    <script>addBackToTop({
-        backgroundColor: '#fff',
-        innerHTML: 'Back to Top',
-        textColor: '#333'
-      })
-    </script>
+    {% include back-to-top.html %}
     <style>
-        #back-to-top {
-          border: 1px solid #ccc;
-          border-radius: 0;
-          font-size: 15px;
-          width: 100px;
-          text-align: center;
-          line-height: 30px;
-          height: 30px;
-        }
 
         .wrapper > header .image.avatar img { width: 130px; }
         .wrapper > header .profile-details { line-height: 1.9; }
@@ -87,6 +72,37 @@
         .wrapper > header .social-icons { margin-top: 10px; }
         .wrapper > section { font-size: 17px; }
         .wrapper > section h2 { font-size: 1.57rem; }
+        .section-heading::after {
+          content: "";
+          display: block;
+          width: 44px;
+          height: 3px;
+          margin-top: 9px;
+          border-radius: 2px;
+          background: linear-gradient(90deg, #ffb125, #f36b00);
+        }
+        .social-icons a.github-profile {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          gap: 7px;
+          box-sizing: border-box;
+          width: auto;
+          height: 30px;
+          padding: 0 13px;
+          border: 1px solid #dce1e6;
+          border-radius: 999px;
+          background: white;
+          font: 600 13px/1 system-ui, sans-serif;
+          vertical-align: middle;
+        }
+        .github-profile i { font-size: 15px; }
+        .social-icons a.github-profile:hover,
+        .social-icons a.github-profile:focus-visible {
+          transform: none;
+          border-color: #8393a8;
+          background: #f5f8fc;
+        }
         .recommended-blogs { padding: 0 20px 36px; }
         .recommended-blogs h2 { font-size: 22px; margin: 0 0 23px; }
         .recommended-blogs li { display: flex; align-items: baseline; gap: 11px; }
@@ -162,8 +178,8 @@
         {% endif %}
 
         {% if site.github_link %}
-        <a aria-label="GitHub" href="{{ site.github_link }}">
-          <i class="fab fa-github"></i>
+        <a class="github-profile" href="{{ site.github_link }}">
+          <i class="fab fa-github" aria-hidden="true"></i>GitHub
         </a>
         {% endif %}
 

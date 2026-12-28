@@ -1,4 +1,4 @@
-<h2 style="margin: 60px 0px 10px;">News</h2>
+<h2 class="section-heading" style="margin: 60px 0px 10px;">News</h2>
 
 <ul>
 <li><strong>[Jul. 2026]</strong> I participated in the <a href="https://viasm.edu.vn/hdkh/truong-he-toan-hoc-sinh-vien-2026">summer school</a> organized by VIASM in Đắk Lắk!</li>

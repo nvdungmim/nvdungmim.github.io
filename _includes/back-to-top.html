@@ -1,0 +1,36 @@
+<style>
+  #back-to-top {
+    position: fixed;
+    z-index: 990;
+    bottom: 20px;
+    right: 20px;
+    bottom: calc(20px + env(safe-area-inset-bottom));
+    width: 100px;
+    height: 36px;
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    background: #13294b;
+    color: #fff;
+    font: 600 12px/1.2 system-ui, sans-serif;
+    box-shadow: 0 2px 7px rgba(19, 41, 75, .24);
+    cursor: pointer;
+  }
+  #back-to-top:hover { background: #203e68; }
+  #back-to-top:focus-visible { outline: 2px solid #ef8700; outline-offset: 3px; }
+  @media print { #back-to-top { display: none; } }
+</style>
+<button id="back-to-top" type="button" hidden>Back to Top</button>
+<script>
+  (() => {
+    const button = document.getElementById('back-to-top');
+    const update = () => { button.hidden = window.scrollY < 1; };
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('pageshow', update);
+    button.addEventListener('click', () => {
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+    });
+    update();
+  })();
+</script>
