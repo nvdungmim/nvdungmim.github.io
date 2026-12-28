@@ -1,9 +1,9 @@
 <h2 style="margin: 60px 0px 10px;">News</h2>
 
 <ul>
-<li><strong>[Jul. 2026]</strong> I will participate in the <a href=" https://viasm.edu.vn/hdkh/truong-he-toan-hoc-sinh-vien-2026">summer school</a> organized by VIASM at Đắk Lắk!</li>
-<li><strong>[Jul. 2025]</strong> I will participate in the <a href="https://viasm.edu.vn/hdkh/truong-he-toan-hoc-sinh-vien-nam-2025">summer school</a> organized by VIASM at Da Nang!</li>
-<li><strong>[Nov. 2024]</strong> I will contribute by organizing some games for children at the <a href="https://viasm.edu.vn/hdkh/MOD-NB-2024">Math Open Day Ninh Binh 2024</a>.</li>
+<li><strong>[Jul. 2026]</strong> I participated in the <a href="https://viasm.edu.vn/hdkh/truong-he-toan-hoc-sinh-vien-2026">summer school</a> organized by VIASM in Đắk Lắk!</li>
+<li><strong>[Jul. 2025]</strong> I participated in the <a href="https://viasm.edu.vn/hdkh/truong-he-toan-hoc-sinh-vien-nam-2025">summer school</a> organized by VIASM in Da Nang!</li>
+<li><strong>[Nov. 2024]</strong> I helped organize games for children at the <a href="https://viasm.edu.vn/hdkh/MOD-NB-2024">Math Open Day Ninh Binh 2024</a>.</li>
 <!--
 <li><strong>[Sep. 2024]</strong> Two papers about <a href="./publications/">3D</a> are accepted to <a href="https://neurips.cc/Conferences/2024">NeurIPS 2024</a> and its D&B track.</li>
 <li><strong>[Sep. 2024]</strong> I will serve as an Area Chair of <a href="https://cvpr.thecvf.com/">CVPR 2025</a>, <a href="https://iclr.cc/">ICLR 2025</a>, and <a href="https://aistats.org/aistats2025/">AISTATS 2025</a>.</li>
