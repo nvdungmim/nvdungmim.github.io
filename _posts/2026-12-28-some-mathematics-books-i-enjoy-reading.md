@@ -1,6 +1,6 @@
 ---
 layout: default
-summary: "{{ page.summary | escape }}"
+summary: "I thought I’d start this blog with two mathematics books I enjoy reading. I’ll add to this list as I discover more books along the way."
 title: Some Mathematics Books I Enjoy Reading
 date: 2026-12-28 06:00:00 +0000
 permalink: /blog/mathematics-books.html
